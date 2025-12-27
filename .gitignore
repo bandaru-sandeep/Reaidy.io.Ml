@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.ipynb_checkpoints/
+# Model file is generated, but user might want to track it or not. Usually binaries are ignored, but for this small exercise it might be fine.
+# However, standard practice is to ignore large binaries.
+# I will ignore it as per best practice, but maybe the user wants it.
+# Given the instructions "package it in .pkl file", it's an output. 
+# Re-reading: "keep track of each new features".
+# I'll ignore the pickle file as it is a build artifact.
+model.pkl
